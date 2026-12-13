@@ -199,3 +199,6 @@
 - If there's anything you think should be included here, you can [submit an issue](https://github.com/mithi/robotics-coursework/issues/new), I'll check it out.
 
 # [☕️](https://ko-fi.com/minimithi)
+
+# Info Website
+- [7 Best Robotics Courses (Free & Paid) for 2026: From Simulation to Real-World Applications] https://www.classcentral.com/report/best-robotics-courses/#best-theoretical-foundation-in-robotics-for-stem-undergraduates-stanford-university
